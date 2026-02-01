@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I Knew It 😍</title>
+
+  <!-- Mobile critical -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      overflow: hidden;
+      font-family: system-ui, -apple-system;
+    }
+
+    .video-wrapper {
+      width: min(90vw, 360px);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+      position: relative;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 20px;
+    }
+
+    .overlay-text {
+      position: absolute;
+      bottom: 12px;
+      width: 100%;
+      text-align: center;
+      color: white;
+      font-size: clamp(1.1rem, 4vw, 1.4rem);
+      text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="video-wrapper">
+    <video autoplay muted playsinline loop>
+      src="love-video.mp4"
+      autoplay
+      playsinline
+      controls
+    ></video>
+
+    <div class="overlay-text">I knew it 💖😍</div>
+  </div>
+
+</body>
+</html>
